@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adidas | Ultraboost Light Details</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .details-container {
+            display: grid;
+            grid-template-columns: 1fr 450px;
+            gap: 40px;
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .gallery-panel {
+            background-color: var(--adidas-gray-light);
+            height: 550px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--adidas-gray-dark);
+        }
+        .meta-panel h1 {
+            font-size: 36px;
+            font-style: italic;
+            text-transform: uppercase;
+            line-height: 1;
+            margin: 10px 0;
+        }
+        .size-selector {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px;
+            margin: 20px 0;
+        }
+        .size-box {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+            font-size: 14px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        .size-box:hover {
+            border-color: #000;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="promo-bar">FREE SHIPPING FOR MEMBERS + EXCLUSIVE ACCESSIBILITY</div>
+        <div class="nav-container">
+            <div class="logo"><a href="index.html">/// adidas</a></div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="shop.html">Men</a></li>
+                    <li><a href="shop.html">Women</a></li>
+                    <li><a href="shop.html">Kids</a></li>
+                    <li><a href="shop.html">New Arrivals</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <span>🔍</span>
+                <span>👤</span>
+                <a href="cart.html">🛒 (1)</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="details-container">
+        <div class="gallery-panel">
+            [ High-Fidelity Master Product Render View ]
+        </div>
+        <div class="meta-panel">
+            <span class="product-category" style="font-size: 14px;">Performance • Running</span>
+            <h1>Ultraboost Light</h1>
+            <div style="font-size: 18px; font-weight: bold; margin-bottom: 30px;">$190.00</div>
+            
+            <h3 style="font-size: 14px; text-transform: uppercase;">Select Size</h3>
+            <div class="size-selector">
+                <div class="size-box">UK 7</div>
+                <div class="size-box">UK 8</div>
+                <div class="size-box">UK 9</div>
+                <div class="size-box">UK 10</div>
+            </div>
+
+            <button class="btn-primary" style="width: 100%; justify-content: center; margin-top: 20px;" onclick="window.location.href='cart.html'">ADD TO BAG</button>
+            
+            <p style="margin-top: 30px; font-size: 14px; line-height: 1.5; color: #333;">
+                Experience epic energy return in the new Ultraboost Light. Our lightest ever responsive foam technology engineered to move you forward cleanly and effectively over any distance framework.
+            </p>
+        </div>
+    </main>
+
+</body>
+</html>

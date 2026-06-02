@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adidas | All Products</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .shop-container {
+            display: flex;
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        .sidebar-filters {
+            width: 250px;
+            padding-right: 20px;
+            flex-shrink: 0;
+        }
+        .filter-group {
+            margin-bottom: 30px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+        .filter-group h3 {
+            font-size: 14px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+        .filter-group label {
+            display: block;
+            font-size: 13px;
+            margin-bottom: 8px;
+            color: #333;
+        }
+        .catalog-content {
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="promo-bar">FREE SHIPPING FOR MEMBERS + EXCLUSIVE ACCESSIBILITY</div>
+        <div class="nav-container">
+            <div class="logo"><a href="index.html">/// adidas</a></div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="shop.html" style="border-bottom: 2px solid #000;">Men</a></li>
+                    <li><a href="shop.html">Women</a></li>
+                    <li><a href="shop.html">Kids</a></li>
+                    <li><a href="shop.html">New Arrivals</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <span>🔍</span>
+                <span>👤</span>
+                <a href="cart.html">🛒 (1)</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="shop-container">
+        <aside class="sidebar-filters">
+            <div class="filter-group">
+                <h3>Category</h3>
+                <label><input type="checkbox"> Sneaker (12)</label>
+                <label><input type="checkbox"> Slides (4)</label>
+                <label><input type="checkbox"> Running (8)</label>
+            </div>
+            <div class="filter-group">
+                <h3>Size</h3>
+                <label><input type="checkbox"> US M 8</label>
+                <label><input type="checkbox"> US M 9</label>
+                <label><input type="checkbox"> US M 10</label>
+            </div>
+        </aside>
+
+        <main class="catalog-content">
+            <h2 style="font-style: italic; text-transform: uppercase;">Men's Sportswear & Sneakers</h2>
+            <div class="product-grid" style="margin: 20px 0; padding: 0;">
+                <div class="product-card" onclick="window.location.href='product.html'">
+                    <div class="product-image">Ultraboost Light Shoes</div>
+                    <div class="product-info">
+                        <div class="product-category">Running</div>
+                        <strong>Ultraboost Light</strong>
+                        <div class="product-price">$190</div>
+                    </div>
+                </div>
+                <div class="product-card" onclick="window.location.href='product.html'">
+                    <div class="product-image">Gazelle Vintage Suede</div>
+                    <div class="product-info">
+                        <div class="product-category">Originals</div>
+                        <strong>Gazelle Shoes</strong>
+                        <div class="product-price">$120</div>
+                    </div>
+                </div>
+                <div class="product-card" onclick="window.location.href='product.html'">
+                    <div class="product-image">NMD_R1 Performance Knit</div>
+                    <div class="product-info">
+                        <div class="product-category">LifeStyle</div>
+                        <strong>NMD_R1 V2 Shoes</strong>
+                        <div class="product-price">$150</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
